@@ -1,0 +1,314 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+.home
+{  color: white;
+    height: 100vh;
+    background-image: url(../img/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* position: relative; */
+}
+@font-face {
+    font-family: "Dance";
+    src: url(../DancingScript-VariableFont_wght.ttf);
+}
+.home nav{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    padding: 35px 0px;
+    justify-content: space-between;
+}
+.home nav h2{
+    font-family: "Dance";
+    font-size: 30px;
+}
+.home nav .Fnav ul{
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+}
+.home nav .Snav ul{
+   display: flex;
+   justify-content: space-between;
+   width: 250px;
+}
+
+.home nav  ul{
+    list-style: none;
+    padding: 15px 0px;
+   
+    font-family: "opensans";
+}
+.home nav  ul a{
+    color: white;
+    text-decoration: none;
+}
+.home nav  ul a:hover{
+    color: #ffbe33;
+}
+
+.home nav .Snav ul button{
+    padding: 8px 30px;
+    background-color: #ffbe33;
+    border: none;
+    border-radius: 45px;
+    margin-bottom: 10px;
+    color: white;
+}
+.home nav .Snav ul button:hover{
+    background-color: #e69c00;
+}
+@font-face {
+    font-family: "opensans";
+    src: url(../OpenSans-VariableFont_wdth\,wght.ttf);
+}
+
+.home .home-content{
+    /* position:absolute; */
+    position: relative;
+    top: 170px;
+    left: 10%;
+    width: 35%;
+}
+.home .home-content h1{
+    font-family:"Dance";
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.home .home-content p{
+    font-size: 16px;
+    font-family: "opensans";
+    margin-bottom: 20px;
+}
+.home .home-content button{
+    padding: 15px 40px;
+    background-color: #ffbe33;
+    border: none;
+    border-radius: 45px;
+    margin-bottom: 50px;
+}
+.home .home-content button:hover{
+    background-color: #e69c00;
+}
+.home .home-content .circles{
+    display: flex;
+   justify-content: space-between;
+   width: 70px;
+}
+.home .home-content .circles .circle{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: white; 
+    
+}
+
+
+
+/* #section 2 */
+
+
+
+
+
+.order{
+    width: 80%;
+    margin: auto;
+    padding: 45px;
+
+}
+.order .order-contanier{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+
+.order-iteams{
+width: 500px;
+margin-top: 50px;
+
+ background-color: #222831;
+}
+
+.order .order-iteams .order_iteam{
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center ;
+    padding: 15px 8px;
+    width: 400px;
+
+}
+
+.order .order-iteams .order_iteam:hover .img-layer img{
+    transform: scale(1.1);
+}
+.order .order-iteams .order_iteam .img-layer{
+    position: relative;
+    overflow: hidden;
+    border: 5px solid #ffbe33;
+    border-radius: 50%;
+    margin-left: 30px;
+}
+.order .order-iteams .order_iteam .img-layer img {
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    transition: transform .3s;
+    
+}
+
+.order-iteams .order_iteam .order-contant{
+    font-family: "Dance";
+}
+.order .order-iteams .order_iteam .order-contant h5{
+    font-size: 24px;
+}
+
+.order .order-iteams .order_iteam .order-contant h6 span{
+font-size: 2.6rem;
+}
+.order .order-iteams .order_iteam .order-contant button{
+    margin-top: 10px;
+    padding: 10px 30px;
+    background-color: #ffbe33;
+    color:#ffffff;
+    border-radius: 45px;
+    
+}
+.order .order-iteams .order_iteam .order-contant button:hover{
+    background-color: #e69c00;
+}
+
+
+
+
+
+.menu {
+  width: 80%;
+  margin: auto;
+  margin-top: 50px;
+}
+.menu .menu-container h2
+{
+    display: flex;
+    justify-content: space-around;
+    font-size: 2.25rem;
+    font-family: "Dance";
+}
+.menu .menu-container ul{
+    
+    display: flex;
+    padding: 0;
+   margin: 45px 0px 70px 0px;
+    justify-content: center;
+    list-style: none;
+  
+}
+.menu .menu-container ul li{
+   margin: 7px 25px;
+    
+}
+.menu .menu-container ul li a{
+    text-decoration: none;
+    color: black;
+}
+.menu .menu-iteams{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.menu .menu-iteams .menu-iteam{
+    width: 30%;
+    background-color:#222831 ;
+    border-radius: 15px;
+    height: 420px;
+    
+}
+
+.menu .menu-iteams .menu-iteam .img{
+   background-color: #f1f2f3;
+ padding: 30px;
+   display: flex;
+justify-content: center;
+align-content: center;
+   overflow: hidden;
+   border-radius: 15px 15px 0px 45px ;
+   margin-bottom: 30px;
+}
+
+.menu .menu-iteams .menu-iteam .img img{
+    height: 145px;
+    width: 80%;
+    transition: transform .5s;
+}
+.menu .menu-iteams .menu-iteam:hover .img img{
+    transform: scale(1.1);
+}
+.menu .menu-iteams .menu-iteam .menu-content {
+    padding: 0px 25px 25px 25px;
+    color: #ffffff;
+    font-family: "opensans";
+}
+.menu .menu-iteams .menu-iteam .menu-content h5 {
+    font-size: 1.25rem;
+    padding: 0px 0px 10px 0px;
+}
+.menu .menu-iteams .menu-iteam .menu-content p{
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+.menu .menu-iteams .menu-iteam .menu-content .option {
+    display: flex;
+    justify-content: space-between;
+    
+}
+.menu .menu-iteams .menu-iteam .menu-content .option h6{
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu .menu-iteams .menu-iteam .menu-content .option a{
+    color: #ffffff;
+    background-color: #ffbe33;
+    position: relative;
+    border-radius: 50%;
+    text-align: center;
+    width: 30px;
+    height: 30px;
+}
+.menu .menu-iteams .menu-iteam .menu-content .option a:hover{
+    background-color: #e69c00;
+}
+.menu .menu-iteams .menu-iteam .menu-content .option a i{
+    position: absolute;
+    top: 8px;
+    right: 6px;
+}
+.menu button{
+   position: relative;
+   top: 30px;
+   left: 42%;
+   background-color: #ffbe33;
+   padding: 15px 60px;
+   border: none;
+   border-radius: 45px;
+   color: white;
+   margin-bottom: 150px;
+}
+.menu button:hover{
+    background-color: #e69c00;
+}
+
+
+
+
